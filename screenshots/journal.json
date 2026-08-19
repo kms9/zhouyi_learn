@@ -1,0 +1,35 @@
+{
+  "url": "http://127.0.0.1:8080/journal",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "观象",
+      "hasCanvas": false,
+      "bodyTextLen": 138,
+      "bodyTextHash": "7fa2269919effb662fa370a21741b47f2556d0ae2636fd9d36494fd0eca5d90e",
+      "bodyTextPrefix": "观象 学习情境易 起卦 六十四卦 方法 记录 记录 假设对照本 记录只保存在这个浏览器里，不经过服务器。换设备、清站点数据或用无",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/journal.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "观象",
+      "hasCanvas": false,
+      "bodyTextLen": 132,
+      "bodyTextHash": "03a8728a1d3715ff3c335ad0fc30c18b42be8e8f3259810bf5dfa7397043f837",
+      "bodyTextPrefix": "观象 起卦 六十四卦 方法 记录 记录 假设对照本 记录只保存在这个浏览器里，不经过服务器。换设备、清站点数据或用无痕窗口，都带",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/journal-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "verdictFile": "/workspace/screenshots/journal.json"
+}

@@ -1,0 +1,35 @@
+{
+  "url": "http://127.0.0.1:8080/method",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "观象",
+      "hasCanvas": false,
+      "bodyTextLen": 846,
+      "bodyTextHash": "b862cca82d244ec7d2639fbb0292cd49c6ed6d821f2c0d723043c5a08e7e78a1",
+      "bodyTextPrefix": "观象 学习情境易 起卦 六十四卦 方法 记录 登录 方法 怎样起卦，怎样读卦 计算层尽量还原传统筮法；解释层只用情境反思卡。卦是",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/method.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "观象",
+      "hasCanvas": false,
+      "bodyTextLen": 840,
+      "bodyTextHash": "14e3689906a29afca803442482cd094b6e5ce66e34f1a577a1c1afa44027a2df",
+      "bodyTextPrefix": "观象 起卦 六十四卦 方法 记录 登录 方法 怎样起卦，怎样读卦 计算层尽量还原传统筮法；解释层只用情境反思卡。卦是假设生成器，",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/method-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "verdictFile": "/workspace/screenshots/method.json"
+}

@@ -1,0 +1,35 @@
+{
+  "url": "http://127.0.0.1:8080/cast?m=coins",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "观象",
+      "hasCanvas": false,
+      "bodyTextLen": 200,
+      "bodyTextHash": "7a1ff2444c47fed819c1e2b87c33790f58b17ca2181c198fe673729aecdd960f",
+      "bodyTextPrefix": "观象 学习情境易 起卦 六十四卦 方法 记录 登录 起卦 三钱法 爻从下往上记录。少阳 7、少阴 8 安静；老阳 9、老阴 6 ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/cast.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "观象",
+      "hasCanvas": false,
+      "bodyTextLen": 194,
+      "bodyTextHash": "5fc3eea5d819e49b46e3fc1d275c65780395b8e31c28968262abd696f3a61936",
+      "bodyTextPrefix": "观象 起卦 六十四卦 方法 记录 登录 起卦 三钱法 爻从下往上记录。少阳 7、少阴 8 安静；老阳 9、老阴 6 为变爻。 阳",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/cast-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "verdictFile": "/workspace/screenshots/cast.json"
+}

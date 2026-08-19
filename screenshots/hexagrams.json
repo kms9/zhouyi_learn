@@ -1,0 +1,35 @@
+{
+  "url": "http://127.0.0.1:8080/hexagrams",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "观象",
+      "hasCanvas": false,
+      "bodyTextLen": 970,
+      "bodyTextHash": "6381906885222b8cd7d91ce7aa42c2c5c2a44e96ae5783b0868de52d0aff7a36",
+      "bodyTextPrefix": "观象 学习情境易 起卦 六十四卦 方法 记录 登录 图册 六十四卦学习卡 每张卡只主问一个学习问题。点进去看诊断、动作、不能推出",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/hexagrams.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "观象",
+      "hasCanvas": false,
+      "bodyTextLen": 964,
+      "bodyTextHash": "1af215baa4678cc61f87bb72525213eb5cac09cce0b94168c5dcd1835f3c1b14",
+      "bodyTextPrefix": "观象 起卦 六十四卦 方法 记录 登录 图册 六十四卦学习卡 每张卡只主问一个学习问题。点进去看诊断、动作、不能推出，以及和邻卦",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/hexagrams-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "verdictFile": "/workspace/screenshots/hexagrams.json"
+}

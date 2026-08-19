@@ -1,0 +1,35 @@
+{
+  "url": "http://127.0.0.1:8080/hexagrams/4",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "观象",
+      "hasCanvas": false,
+      "bodyTextLen": 722,
+      "bodyTextHash": "171959d4e3086170759804dcb6869f9f93f5580b448103f14a04d6c20407ebfe",
+      "bodyTextPrefix": "观象 学习情境易 起卦 六十四卦 方法 记录 登录 全部卦卡 学习情境卡 第 04 卦 ䷃ 蒙 启蒙与自主判断 坎下艮上 · 核",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/hexagram-4.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "观象",
+      "hasCanvas": false,
+      "bodyTextLen": 716,
+      "bodyTextHash": "0f5910c1ed2cfa67fea7a8c9766f9a8581b0420828549fa2861d2ef408707225",
+      "bodyTextPrefix": "观象 起卦 六十四卦 方法 记录 登录 全部卦卡 学习情境卡 第 04 卦 ䷃ 蒙 启蒙与自主判断 坎下艮上 · 核心动词「求教",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/hexagram-4-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "verdictFile": "/workspace/screenshots/hexagram-4.json"
+}

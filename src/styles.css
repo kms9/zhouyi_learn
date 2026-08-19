@@ -1,0 +1,64 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@theme {
+  --color-bg: #f3eee4;
+  --color-bg-elevated: #faf6ee;
+  --color-bg-ink: #1a1714;
+  --color-fg: #1a1714;
+  --color-fg-muted: #6b6560;
+  --color-fg-subtle: #8a847c;
+  --color-primary: #8f3a2c;
+  --color-primary-fg: #faf6ee;
+  --color-border: #d9d1c3;
+  --color-border-strong: #c4b9a8;
+  --color-paper: #faf6ee;
+  --color-seal: #8f3a2c;
+  --color-background: #f3eee4;
+  --color-foreground: #1a1714;
+  --color-card: #faf6ee;
+  --color-card-foreground: #1a1714;
+  --color-muted: #ebe4d6;
+  --color-muted-foreground: #6b6560;
+  --color-accent: #8f3a2c;
+  --color-accent-foreground: #faf6ee;
+  --color-destructive: #8f3a2c;
+  --color-input: #d9d1c3;
+  --color-ring: #8f3a2c;
+  --radius: 0.75rem;
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --font-sans: "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", system-ui, sans-serif;
+  --font-serif: "Noto Serif SC", "Songti SC", "STSong", "SimSun", serif;
+  --font-display: "Noto Serif SC", "Songti SC", "STSong", serif;
+  --motion-quick: 150ms;
+  --motion-fast: 250ms;
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+  h1, h2, h3 {
+    text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

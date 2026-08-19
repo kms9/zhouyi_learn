@@ -1,0 +1,35 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "观象",
+      "hasCanvas": false,
+      "bodyTextLen": 522,
+      "bodyTextHash": "0927f83bf9c46d6a68f58163d73efd61bc840cdf213978ca7bc3402d4a9beaa8",
+      "bodyTextPrefix": "观象 学习情境易 起卦 六十四卦 方法 记录 GUAN XIANG 把学习困境 变成可验证的假设 这不是算命。抽到一卦，只换一个",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "观象",
+      "hasCanvas": false,
+      "bodyTextLen": 516,
+      "bodyTextHash": "0cf0a39a1492b092c97e864cd6797e0173c5f77576b37a6de851223d201e5463",
+      "bodyTextPrefix": "观象 起卦 六十四卦 方法 记录 GUAN XIANG 把学习困境 变成可验证的假设 这不是算命。抽到一卦，只换一个观察角度。解",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}

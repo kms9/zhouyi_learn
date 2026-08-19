@@ -1,0 +1,35 @@
+{
+  "url": "http://127.0.0.1:8081/result?m=coins&l=978768&q=%E6%88%91%E4%B8%8D%E6%95%A2%E4%BA%A4%E4%BD%9C%E4%B8%9A",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "观象",
+      "hasCanvas": false,
+      "bodyTextLen": 1814,
+      "bodyTextHash": "ecef931c5c127d25be8cf6ea194b54f9cbe7c423e0abcd1c58126b81154d5a1d",
+      "bodyTextPrefix": "观象 学习情境易 起卦 六十四卦 方法 记录 登录 解卦 ䷵ 归妹 之 ䷮ 困 问题：我不敢交作业 三钱法· 2 爻动 · 初爻",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/built-result.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "观象",
+      "hasCanvas": false,
+      "bodyTextLen": 1808,
+      "bodyTextHash": "0e5b540aee541501b8496fcca13b4e425ee795be2d799ca662624af9417afcc1",
+      "bodyTextPrefix": "观象 起卦 六十四卦 方法 记录 登录 解卦 ䷵ 归妹 之 ䷮ 困 问题：我不敢交作业 三钱法· 2 爻动 · 初爻、五爻 二爻",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/built-result-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "verdictFile": "/workspace/screenshots/built-result.json"
+}
